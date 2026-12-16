@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "description": "Immutable public practice-paper catalogue.",
+  "papers": [
+    {
+      "testId": "jee-main-demo-mock-01",
+      "paperVersion": "2026-04-02",
+      "path": "papers/jee-main-demo-mock-01/2026-04-02.json"
+    }
+  ]
+}
