@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "papers": [
+    {
+      "testId": "jee-main-demo-mock-01",
+      "paperVersion": "v1.0",
+      "path": "jee-main-demo-mock-01/v1.0.json"
+    }
+  ]
+}
